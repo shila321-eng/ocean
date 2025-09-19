@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ocean Watch - Report Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#1193d4",
+            "background-light": "#f6f7f8",
+            "background-dark": "#101c22",
+          },
+          fontFamily: {
+            "display": ["Public Sans"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-gray-800 dark:text-gray-200">
+<div class="flex flex-col min-h-screen">
+<header class="sticky top-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm z-10">
+<div class="flex items-center p-4">
+<button class="p-2 -ml-2 text-gray-700 dark:text-gray-300">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="text-xl font-bold text-center flex-1 text-gray-900 dark:text-white">Report Details</h1>
+<div class="w-8"></div>
+</div>
+</header>
+<main class="flex-1 overflow-y-auto">
+<div class="aspect-w-16 aspect-h-9">
+<img alt="Hazard image" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_a4UtJvhwzxZa-D0GpYOvr0RW-altDa0iul6OQnsGcahYhAoZSFL73H908QSLL1R1SWoT387E2OjiNxrpJPluLHYBZhmvOcxQMlkv73a3y9hsbYlJC_M7jLwKGtjqQMDKq1eESm7kEeI8kaE5TYYnt9tloAKCllB0Ukzs1G6QAc9GpOH33G2oLMCseQmhSo7aOQZnAPAEIheKxpb2pwJYMlD0jw9l_RK6GNflyzbdliodDihKphu97Wzw9A5UBS2qenB4bwpHhw"/>
+</div>
+<div class="p-4 space-y-6">
+<div class="space-y-2">
+<h2 class="text-sm font-medium text-primary">Hazard Type</h2>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark shadow-[0_1px_3px_rgba(0,0,0,0.03)] dark:shadow-[0_1px_3px_rgba(255,255,255,0.03)]">
+<div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">waves</span>
+</div>
+<p class="text-base font-semibold text-gray-800 dark:text-gray-200">Coastal Flooding</p>
+</div>
+</div>
+<div class="space-y-2">
+<h2 class="text-sm font-medium text-primary">Location</h2>
+<div class="flex items-start gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark shadow-[0_1px_3px_rgba(0,0,0,0.03)] dark:shadow-[0_1px_3px_rgba(255,255,255,0.03)]">
+<div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary mt-1">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-base font-semibold text-gray-800 dark:text-gray-200">Miami Beach</p>
+<p class="text-sm text-gray-600 dark:text-gray-400">123 Ocean Drive, Miami, FL</p>
+</div>
+</div>
+</div>
+<div class="space-y-2">
+<h2 class="text-sm font-medium text-primary">Time</h2>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark shadow-[0_1px_3px_rgba(0,0,0,0.03)] dark:shadow-[0_1px_3px_rgba(255,255,255,0.03)]">
+<div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<p class="text-base font-semibold text-gray-800 dark:text-gray-200">2024-07-26 14:30</p>
+</div>
+</div>
+<div class="space-y-2">
+<h2 class="text-sm font-medium text-primary">Verification Status</h2>
+<div class="flex items-center gap-3 p-3 rounded-lg bg-background-light dark:bg-background-dark shadow-[0_1px_3px_rgba(0,0,0,0.03)] dark:shadow-[0_1px_3px_rgba(255,255,255,0.03)]">
+<div class="flex items-center justify-center size-10 rounded-full bg-primary/10 text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+<p class="text-base font-semibold text-gray-800 dark:text-gray-200">Verified</p>
+</div>
+</div>
+</div>
+</main>
+<footer class="sticky bottom-0 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-sm border-t border-gray-200 dark:border-gray-800">
+<nav class="flex justify-around p-2">
+<a class="flex flex-col items-center gap-1 p-2 rounded-lg text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">map</span>
+<span class="text-xs font-medium">Map</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 text-white bg-primary rounded-full aspect-square -translate-y-4 shadow-lg shadow-primary/30" href="#">
+<span class="material-symbols-outlined">add</span>
+</a>
+<a class="flex flex-col items-center gap-1 p-2 rounded-lg text-gray-600 dark:text-gray-400 hover:text-primary dark:hover:text-primary" href="#">
+<span class="material-symbols-outlined">notifications</span>
+<span class="text-xs font-medium">Alerts</span>
+</a>
+</nav>
+</footer>
+</div>
+
+</body></html>
